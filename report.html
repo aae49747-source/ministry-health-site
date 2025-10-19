@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>وزارة الصحة - البلاغات</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  
+<header>
+  <div class="topbar container">
+    <div class="brand">
+      <div class="logo"><img src="assets/logo.png" alt="شعار وزارة الصحة"></div>
+      <div class="title">
+        <div class="name">وزارة الصحة</div>
+        <div class="sub">دولة دينجر</div>
+      </div>
+    </div>
+  </div>
+  <nav class="nav container"><a class="" href="index.html">الرئيسية</a><a class="" href="apply.html">طلب تقديم</a><a class="" href="rules.html">الأنظمة</a><a class="active" href="report.html">بلاغ</a><a class="" href="faq.html">الأسئلة الشائعة</a><a class="" href="crew.html">الطاقم</a></nav>
+</header>
+
+  <main class="container">
+    
+<section class="card">
+  <h1>إرسال بلاغ</h1>
+  <div class="form">
+    <label>الاسم (اختياري)</label>
+    <input type="text">
+    <label>نوع البلاغ</label>
+    <select>
+      <option>إصابة</option>
+      <option>حالة إغماء</option>
+      <option>حادث طريق</option>
+      <option>حالة طارئة أخرى</option>
+    </select>
+    <label>العنوان أو الموقع</label>
+    <input type="text" placeholder="مثال: شارع المحطة - تقاطع 4">
+    <label>تفاصيل إضافية</label>
+    <textarea rows="3"></textarea>
+    <div style="margin-top:12px;display:flex;gap:8px">
+      <button class="btn" onclick="toast('تم استلام البلاغ وسيتم إشعار أقرب طاقم')">إرسال البلاغ</button>
+      <button class="btn ghost" type="reset">مسح</button>
+    </div>
+  </div>
+</section>
+
+  </main>
+  <footer>© وزارة الصحة - دولة دينجر</footer>
+  <script>
+    // Simple JS hooks (alerts for placeholders)
+    function toast(msg){ alert(msg); }
+  </script>
+</body>
+</html>
